@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>objek browser</title>
+</head>
+<body>
+    <h1 id="judul">judul awal</h1>
+    <button id="ubah" type="button">ubah judul</button>
+    <p id="info"> tombol belum diklik.</p>
+
+    <script>
+        const judul = document.getElementById("judul");
+        const tombol = document.getElementById("ubah");
+        const info = document.getElementById("info");
+
+        tombol.addEventListener("click", function () {
+            judul.textContent ="judul baru";
+            info.textContent = "judul tab:" + document.title;
+            console.log(window.location.protocol);
+        })
+
+    </script>
+</body>
+</html>
